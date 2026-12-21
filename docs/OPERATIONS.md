@@ -196,7 +196,7 @@ Primary CI restores the locked/audited graph, builds with warnings as errors, an
 
 ## Dependency maintenance
 
-Dependabot maintains **NuGet** and **GitHub Actions** weekly.
+Dependabot maintains **NuGet** under its configured schedule and checks **GitHub Actions** every calendar day. The exact schedules and narrow scanner cooldown exception are defined in `.github/dependabot.yml`.
 
 - routine minor/patch updates may be grouped;
 - major Selenium/xUnit/.NET ecosystem changes remain independently attributable;
@@ -250,3 +250,13 @@ Dependabot maintains **NuGet** and **GitHub Actions** weekly.
 - [`../CONTRIBUTING.md`](../CONTRIBUTING.md) — change-quality expectations.
 
 A strong Selenium framework makes the failing boundary obvious: toolchain, dependency graph, security policy, configuration, fixture lifecycle, browser construction, browser-context ownership, synchronization, application behavior, evidence, Grid transport, or deployed environment.
+
+## Scanner currency and queued governance
+
+The reviewed immutable CodeQL Action revision is shared by C# and Python/Actions analysis. Native Actions discovery checks every calendar day at 09:00 America/New_York. Ordinary Actions retain three-day stabilization; only the exact CodeQL scanner family is exempt. NuGet schedules, committed locks, the exact .NET SDK, test runner and browser/audit contracts remain unchanged.
+
+The protected scanner-policy guard runs in required security preparation and read-only governance tests. It rejects hidden/duplicate policy mappings, disabled or redirected discovery, broad cooldown exemptions, weekday-only schedules, mutable/mismatched scanner references and versions below the reviewed safety floor. Future immutable releases still require independent qualification.
+
+The existing trusted-governance mutex retains its identity and noncanceling execution. Native `queue: max` preserves up to 100 pending runs without granting extra authorization. Exact-current-main checks, canonical successful PR-event verification, signed-source semantics, owner approval, schedules and post-merge proof remain mandatory.
+
+Native Dependency Review access is a separate administrative coverage requirement. Successful locked NuGet audits, CodeQL and repository scans do not restore an unavailable comparison endpoint.
