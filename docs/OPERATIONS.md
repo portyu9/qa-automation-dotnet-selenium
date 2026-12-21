@@ -196,7 +196,7 @@ Primary CI restores the locked/audited graph, builds with warnings as errors, an
 
 ## Dependency maintenance
 
-Dependabot maintains **NuGet** and **GitHub Actions** weekly.
+Dependabot maintains **NuGet** under its configured schedule and checks **GitHub Actions** every calendar day. The exact schedules and narrow scanner cooldown exception are defined in `.github/dependabot.yml`.
 
 - routine minor/patch updates may be grouped;
 - major Selenium/xUnit/.NET ecosystem changes remain independently attributable;
