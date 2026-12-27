@@ -59,7 +59,9 @@
     ".github/scripts/validate_codeql_sarif.py",
     ".github/scripts/validate_codeql_sarif_selfcheck.py",
     ".github/scripts/validate_security_stack.py",
-    ".github/scripts/validate_scanner_updates.py"
+    ".github/scripts/validate_scanner_updates.py",
+    ".github/scripts/dependabot_refresh_delivery.py",
+    ".github/scripts/dependabot_refresh_delivery_selfcheck.py"
   ],
   "ecosystems": {
     "nuget": {
